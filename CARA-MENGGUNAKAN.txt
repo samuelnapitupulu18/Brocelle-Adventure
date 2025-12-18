@@ -1,0 +1,220 @@
+========================================
+CARA MENGGUNAKAN WEBSITE BORCELLE ADVENTURE
+========================================
+
+FLOW LENGKAP DARI AWAL HINGGA PEMESANAN
+========================================
+
+1. IMPORT DATABASE
+   - Buka phpMyAdmin: http://localhost/phpmyadmin
+   - Import file: php-version/database.sql
+   - Database akan dibuat otomatis dengan data produk
+
+2. KONFIGURASI
+   - Edit: php-version/config/database.php
+   - Sesuaikan: DB_HOST, DB_USER, DB_PASS
+   - Default: localhost, root, (kosong)
+
+3. BUAT FOLDER UPLOADS
+   - Buat folder: php-version/uploads/payments/
+   - Set permission: Write (Windows: Properties > Security > Edit)
+
+4. AKSES WEBSITE
+   - User: http://localhost/Brocelle/php-version/
+   - Admin: http://localhost/Brocelle/php-version/admin/
+
+5. LOGIN ADMIN
+   - Email: admin@borcelle.com
+   - Password: password
+   - GANTI PASSWORD SETELAH LOGIN PERTAMA!
+
+========================================
+FLOW USER (DARI KOSONG HINGGA PEMESANAN)
+========================================
+
+STEP 1: SPLASH SCREEN
+- Buka: http://localhost/Brocelle/php-version/splash.php
+- Tampil logo dengan animasi
+- Auto redirect ke onboarding setelah 2 detik
+
+STEP 2: ONBOARDING
+- Halaman 1: Selamat Datang
+- Halaman 2: Peralatan Berkualitas  
+- Halaman 3: Siap untuk petualangan
+- Klik "Skip" atau "Next" untuk navigasi
+- Setelah step 3, redirect ke login
+
+STEP 3: LOGIN / REGISTRASI
+- Jika belum punya akun: Klik "Daftar"
+- Isi: Email, Password, Konfirmasi Password
+- Jika sudah punya: Login dengan email & password
+- Setelah login, redirect ke home
+
+STEP 4: BROWSE PRODUK (HOME)
+- Lihat semua produk
+- Klik kategori untuk filter
+- Gunakan search bar untuk mencari produk
+- Klik produk untuk lihat detail
+- Klik "Beli Langsung" → Langsung ke checkout (harus login)
+- Klik "+ Keranjang" → Tambah ke cart
+
+STEP 5: DETAIL PRODUK
+- Lihat gambar, deskripsi, detail produk
+- Klik "Beli Langsung" → Checkout
+- Klik "+ Keranjang" → Add to cart
+- Jika belum login → Redirect ke login
+
+STEP 6: SHOPPING CART
+- Lihat semua item di cart
+- Update quantity dengan tombol +/-
+- Hapus item dengan tombol trash
+- Lihat total harga
+- Klik "Checkout" → Ke halaman checkout
+- Jika belum login → Warning untuk login
+
+STEP 7: CHECKOUT
+- Review alamat pengiriman
+- Review item pesanan
+- Pilih metode pembayaran (Transfer bank, E-Wallet, Cash)
+- Pilih tanggal ambil & kembali
+- Lihat rincian pembayaran
+- Klik "Buat Pesanan" → Create order → Redirect ke payment
+
+STEP 8: PEMBAYARAN
+- Lihat ringkasan pesanan
+- Lihat instruksi pembayaran (nomor rekening)
+- Upload bukti pembayaran (gambar)
+- Input transaction ID / nomor referensi
+- Klik "Upload Bukti Pembayaran"
+- Status: Pending (menunggu verifikasi admin)
+
+STEP 9: KONFIRMASI PESANAN
+- Lihat order number
+- Lihat detail pesanan lengkap
+- Lihat status pembayaran
+- Link ke payment jika masih pending
+- Link ke "Pesanan Saya"
+
+STEP 10: PESANAN SAYA
+- Lihat semua pesanan user
+- Lihat status setiap pesanan
+- Quick actions: Detail, Bayar, Rating
+- Filter by status (jika ada)
+
+STEP 11: AKUN / PROFILE
+- Edit profil: Nama, Phone, Alamat
+- Lihat email (read-only)
+- Link ke "Pesanan Saya"
+- Logout
+
+========================================
+FLOW ADMIN (VERIFIKASI & MANAJEMEN)
+========================================
+
+1. LOGIN ADMIN
+   - Email: admin@borcelle.com
+   - Password: password
+
+2. DASHBOARD
+   - Lihat statistik: Orders, Products, Users, Revenue
+   - Recent orders
+
+3. VERIFIKASI PEMBAYARAN
+   - Menu: Payments
+   - Lihat semua pembayaran pending
+   - Klik "Lihat Bukti" untuk melihat bukti pembayaran
+   - Update status: Pending → Paid
+   - Order status otomatis terupdate
+
+4. MANAJEMEN PESANAN
+   - Menu: Orders
+   - Lihat semua pesanan
+   - Update status: Pending → Confirmed → Processing → Shipped → Delivered
+   - Lihat detail pesanan
+
+5. MANAJEMEN PRODUK
+   - Menu: Products
+   - Tambah produk baru
+   - Edit produk
+   - Hapus produk
+   - Kelola stok
+
+========================================
+FITUR LENGKAP
+========================================
+
+✅ Splash Screen
+✅ Onboarding (3 halaman)
+✅ Login & Registrasi
+✅ Browse Produk dengan Kategori
+✅ Search Produk
+✅ Detail Produk
+✅ Shopping Cart
+✅ Checkout dengan Validasi
+✅ Multiple Payment Methods
+✅ Upload Bukti Pembayaran
+✅ Order Tracking
+✅ My Orders (History)
+✅ Profile Management
+✅ Admin Panel dengan CRUD
+✅ Payment Verification
+✅ Order Status Management
+
+========================================
+VALIDASI & ERROR HANDLING
+========================================
+
+✅ Login required untuk checkout & payment
+✅ Cart validation
+✅ Date validation (return > pickup)
+✅ Form validation
+✅ Error messages
+✅ Success notifications
+✅ Redirect after login
+✅ Product stock check (bisa ditambahkan)
+
+========================================
+TIPS TESTING
+========================================
+
+1. Test sebagai Guest:
+   - Browse produk ✅
+   - Add to cart ✅
+   - Coba checkout → Harus login ✅
+
+2. Test sebagai User:
+   - Register/Login ✅
+   - Browse & add to cart ✅
+   - Checkout ✅
+   - Upload payment proof ✅
+   - Lihat pesanan ✅
+
+3. Test sebagai Admin:
+   - Login admin ✅
+   - Verifikasi pembayaran ✅
+   - Update status pesanan ✅
+   - CRUD produk ✅
+
+========================================
+TROUBLESHOOTING
+========================================
+
+Error: Database connection failed
+→ Cek config/database.php
+→ Pastikan MySQL running
+→ Pastikan database sudah diimport
+
+Error: Upload failed
+→ Cek permission folder uploads/payments/
+→ Pastikan folder ada dan writable
+
+Error: Session tidak bekerja
+→ Cek php.ini untuk session settings
+→ Pastikan session_start() dipanggil
+
+Error: Produk tidak muncul
+→ Pastikan database sudah diimport
+→ Cek status produk (harus 'active')
+
+========================================
+

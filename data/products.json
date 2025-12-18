@@ -1,0 +1,243 @@
+[
+  {
+    "id": "1",
+    "name": "Tenda NSM Expedition 6",
+    "category": "Tenda",
+    "price": 99000,
+    "priceUnit": "jam",
+    "image": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=500",
+    "description": "Tenda berkualitas tinggi untuk ekspedisi dengan kapasitas 6 orang. Tahan cuaca ekstrem dan mudah dipasang.",
+    "details": [
+      "Kapasitas: 6 orang",
+      "Material: Waterproof polyester",
+      "Dimensi: 300x300x180 cm",
+      "Berat: 8.5 kg",
+      "Tahan angin hingga 60 km/jam"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Tenda Borneo Expedition 4",
+    "category": "Tenda",
+    "price": 50000,
+    "priceUnit": "2 jam",
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=500",
+    "description": "Tenda dome dengan kapasitas 4 orang, cocok untuk camping keluarga.",
+    "details": [
+      "Kapasitas: 4 orang",
+      "Material: Nylon tahan air",
+      "Dimensi: 240x240x150 cm",
+      "Berat: 5.2 kg"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Tenda GO pro Expedition 4",
+    "category": "Tenda",
+    "price": 50000,
+    "priceUnit": "34 jam",
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=500",
+    "description": "Tenda profesional untuk petualangan outdoor dengan fitur lengkap.",
+    "details": [
+      "Kapasitas: 4 orang",
+      "Material: High-grade polyester",
+      "Dimensi: 250x250x160 cm",
+      "Berat: 6 kg"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Sleeping Bag Model Mummy",
+    "category": "Sleeping Bag",
+    "price": 8000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=500",
+    "description": "Sleeping bag model mummy dengan isolasi termal yang baik untuk cuaca dingin.",
+    "details": [
+      "Material: Polyester fill",
+      "Suhu nyaman: -5°C hingga 15°C",
+      "Berat: 1.2 kg",
+      "Dimensi: 220x80 cm"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Carrier 45L",
+    "category": "Carrier",
+    "price": 15000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+    "description": "Tas carrier 45 liter dengan sistem suspensi yang nyaman untuk hiking.",
+    "details": [
+      "Kapasitas: 45L",
+      "Material: Nylon",
+      "Sistem suspensi: Adjustable",
+      "Berat: 1.8 kg"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Carrier 60L",
+    "category": "Carrier",
+    "price": 20000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+    "description": "Tas carrier 60 liter untuk perjalanan multi-hari dengan fitur lengkap.",
+    "details": [
+      "Kapasitas: 60L",
+      "Material: Polyester",
+      "Rain cover included",
+      "Berat: 2.2 kg"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Head Lamp",
+    "category": "Headlamp",
+    "price": 5000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1605647540924-852290f6b0d5?w=500",
+    "description": "Headlamp LED dengan berbagai mode pencahayaan untuk aktivitas malam.",
+    "details": [
+      "LED: 3 mode (low, medium, high)",
+      "Baterai: 3x AAA",
+      "Jangkauan: 50-100 meter",
+      "Waterproof: IPX4"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Hammock",
+    "category": "Hammock",
+    "price": 5000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1504851149312-7a075b496cc7?w=500",
+    "description": "Hammock portabel dengan tali pengikat untuk relaksasi di alam.",
+    "details": [
+      "Material: Nylon parachute",
+      "Kapasitas: 2 orang",
+      "Berat: 0.5 kg",
+      "Dimensi: 300x200 cm"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Fly Sheet",
+    "category": "Fly Sheet",
+    "price": 10000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1504851149312-7a075b496cc7?w=500",
+    "description": "Fly sheet tahan air untuk perlindungan tambahan tenda.",
+    "details": [
+      "Material: Waterproof polyester",
+      "Dimensi: 300x300 cm",
+      "Berat: 1.5 kg",
+      "UV protection"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Sepatu Tracking",
+    "category": "Sepatu",
+    "price": 34000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    "description": "Sepatu tracking dengan grip yang kuat untuk medan terjal.",
+    "details": [
+      "Material: Leather & mesh",
+      "Sole: Vibram",
+      "Waterproof",
+      "Ukuran: 38-45"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Tracking Pole",
+    "category": "Tracking Pole",
+    "price": 15000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=500",
+    "description": "Trekking pole aluminium dengan sistem anti-shock.",
+    "details": [
+      "Material: Aluminum alloy",
+      "Panjang: 65-135 cm (adjustable)",
+      "Berat: 280g per pole",
+      "Anti-shock system"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Kursi Portable",
+    "category": "Kursi Portable",
+    "price": 15000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=500",
+    "description": "Kursi portable yang ringan dan mudah dibawa untuk camping.",
+    "details": [
+      "Material: Aluminum alloy",
+      "Dimensi: 35x35x58 cm",
+      "Berat: 900g",
+      "Kapasitas: 120 kg"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Cooking Set",
+    "category": "Cooking Set",
+    "price": 10000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=500",
+    "description": "Set peralatan masak lengkap untuk kebutuhan camping.",
+    "details": [
+      "Material: Anodized aluminum",
+      "Non-stick coating",
+      "Komponen: Panci, wajan, mangkuk, sendok",
+      "Berat: 1.2 kg"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Kompor",
+    "category": "Kompor",
+    "price": 10000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=500",
+    "description": "Kompor portable dengan sistem piezo ignition.",
+    "details": [
+      "Material: Stainless steel & aluminum",
+      "Bahan bakar: Butane/propane",
+      "Daya: 3000W",
+      "Piezo ignition"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Gas",
+    "category": "Gas",
+    "price": 5000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=500",
+    "description": "Tabung gas untuk kompor portable.",
+    "details": [
+      "Kapasitas: 230g",
+      "Bahan bakar: Butane/propane mix",
+      "Kompatibel dengan kompor screw-type"
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Matras",
+    "category": "Matras",
+    "price": 5000,
+    "priceUnit": "24 jam",
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=500",
+    "description": "Matras tidur portabel dengan isolasi yang baik.",
+    "details": [
+      "Material: Foam & PVC",
+      "Dimensi: 200x60 cm",
+      "Berat: 0.8 kg",
+      "Tebal: 1.5 cm"
+    ]
+  }
+]
+

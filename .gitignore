@@ -1,0 +1,25 @@
+# PHP
+/vendor/
+composer.lock
+
+# Data files (jika tidak ingin di-commit)
+# php-version/data/users.json
+# php-version/data/orders.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
